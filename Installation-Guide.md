@@ -22,12 +22,12 @@ Please select the location you want to store the database and photos in. I recom
 
 Click "Next" The application will automatically set up the database. This is the point at which you could receive an error if your system doesn't have LocalDb set up properly or if there is some unexpected database issue. Please log an issue against this repository. 
 
-![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/Wizard3.PNG)
-
 Optionally: If you want to index photos on your file system, specify the directories your photos reside in. You only need to provide the root folder. 
 
-for example, if your photos are in "c:\Users\name\Pictures\a\" and "c:\Users\name\Pictures\b\", you only need to specify "c:\Users\name\Pictures\".
+For example, if your photos are in "c:\Users\name\Pictures\a\" and "c:\Users\name\Pictures\b\", you only need to specify "c:\Users\name\Pictures\".
 
 If you need to include multiple roots, include them on separate lines. You can also use UNC paths (e.g. "\\computer\share\path\to\files\").
 
-Once you have completed the wizard, the system will be ready for use: [[First Use Guide]].
+![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/Wizard3.PNG)
+
+Once you have completed the wizard, the system will be ready for use, see: [[First Use Guide]].
