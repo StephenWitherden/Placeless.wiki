@@ -35,9 +35,9 @@ Once complete, the system will automatically generate thumbnails and attributes.
 
 ## Gallery view
 
-Once loaded, click on "Gallery" to see your photos.
+Once loaded, click on "Gallery" to see your photos. The image below shows the user interface available in the application.
 
-![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/FullApp.PNG)
+![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/UI.PNG)
 
 The gallery displays a combo box on the top left with the name of the currently selected attribute. Supported attributes at the moment are "Year Created" and "Set" (corresponding to Flickr photoset).
 
