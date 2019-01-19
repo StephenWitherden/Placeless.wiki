@@ -32,3 +32,19 @@ Once complete, the system will automatically generate thumbnails and attributes.
 
 Assuming you have set up folders to load files from, you can click "Folders" to collect photos from your file system. 
 Once complete, the system will automatically generate thumbnails and attributes. You must have thumbnails and attributes available before you can see any of your files in placeless. You can always manually generate thumbnails and attributes by clicking on "Generate Thumbnails" and "Derive Attributes" respectively. 
+
+## Gallery view
+
+Once loaded, click on "Gallery" to see your photos.
+
+![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/FullApp.PNG)
+
+The gallery displays a combo box on the top left with the name of the currently selected attribute. Supported attributes at the moment are "Year Created" and "Set" (corresponding to Flickr photoset).
+
+Click on an attribute value on the left hand side to see the photos which correspond to that attribute value. Click on a photo to see details about that photo. 
+
+## Export functionality 
+
+Right-click an attribute value and select "Export" to export all photos that share that attribute value. 
+
+![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/Export.PNG)
