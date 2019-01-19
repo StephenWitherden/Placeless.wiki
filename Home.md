@@ -1,5 +1,5 @@
 Welcome to the Placeless wiki!
 
-[[Installation Guide]]
+[[Installation Guide]] | [[First Use Guide]] | [[Design Philosophy]] | [[Roadmap]]
 
-[[First Use Guide]]
+![](https://github.com/StephenWitherden/Placeless/raw/master/WikiFiles/FullApp.PNG)
