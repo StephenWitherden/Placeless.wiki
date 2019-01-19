@@ -1,4 +1,4 @@
-Welcome to the Placeless wiki!
+Placeless is a database driven desktop-based photo management system. It can load photos from systems such as Flickr.
 
 [[Installation Guide]] | [[First Use Guide]] | [[Design Philosophy]] | [[Roadmap]]
 
